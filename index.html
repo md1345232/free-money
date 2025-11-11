@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>You Win 1000$</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+
+    button {
+      background-color: gold;
+      color: black;
+      font-size: 24px;
+      font-weight: bold;
+      padding: 20px 40px;
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ffd700;
+      transform: scale(1.1);
+    }
+
+    /* Popup background */
+    .popup-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      display: none;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Popup box */
+    .popup-box {
+      background: white;
+      border-radius: 15px;
+      padding: 30px 50px;
+      text-align: center;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+      animation: pop 0.3s ease;
+    }
+
+    .popup-box h2 {
+      color: #0072ff;
+      margin-bottom: 10px;
+    }
+
+    .popup-box p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .popup-box button {
+      background: #0072ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .popup-box button:hover {
+      background: #0059cc;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.7); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="showPopup()">You Win 1000$</button>
+
+  <div class="popup-bg" id="popup">
+    <div class="popup-box">
+      <h2>🎉 Congratulations!</h2>
+      <p>Share to 5 people to get 1000$ 💸</p>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <script>
+    function showPopup() {
+      document.getElementById("popup").style.display = "flex";
+    }
+
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
+<script type='text/javascript' src='//pl28028271.effectivegatecpm.com/a4/78/9b/a4789b9f7aece1861b68d8ec7c38728a.js'></script>
